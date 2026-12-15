@@ -4,4 +4,5 @@
 
 apt build-dep emacs
 add-apt-repository  "deb http://gb.archive.ubuntu.com/ubuntu jammy main"
+apt install -y libmagickwand-dev
 apt update -y

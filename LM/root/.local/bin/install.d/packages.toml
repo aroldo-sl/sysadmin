@@ -6,6 +6,7 @@
 # "arp-scan" = ""
 # "bluetooth" = ""
 # "build-essential" = ""
+"cmake" = ""
 # "default-jdk" = ""
 "dconf-editor" = ""
 # "fd-find" = ""  # command: fdfind 
@@ -24,6 +25,8 @@
 # "libgtk2.0-dev" = ""
 # "librsvg2-bin" = ""
 # "libsqlite3-dev" = ""
+"xapp-sn-watcher" = ""
+"libxapp-gtk3-module" = ""
 # "members" = ""
 # # "mit-scheme" = "" #[use Guile instead] 
 # "most" = ""
