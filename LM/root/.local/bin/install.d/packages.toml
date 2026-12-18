@@ -65,33 +65,36 @@
 # ##configure: libpcsclite not found, smart cards won't be supported.
 # "libsane-dev" = "" # 64-bit development files not found, scanners won't be supported.
 # "libusb-dev" = "" #-1.0 64-bit development files not found (or too old), USB devices won't be supported.
-"libv4l-dev" = "" # 64-bit development files not found.
-"libva-dev" = "" #-drm 64-bit development files not found, VA video acceleration won't be supported.
-"libgphoto2-dev" = "" # 64-bit development files not found, digital cameras won't be supported.
-"libpulse-dev" = "" # 64-bit development files not found or too old, Pulse won't be supported.
-"libffmpeg-nvenc-dev" = ""
-"libffmpeg-ocaml" = ""
-"libffmpeg-ocaml-dev" = ""
-"libffmpeg-ocaml-dev-vprs6" = ""
-"libffmpeg-ocaml-vprs6" = ""                                                                       
-"libffmpegthumbnailer-dev" = ""                               
-"libffmpegthumbnailer4v5" = ""          
+# "libv4l-dev" = "" # 64-bit development files not found.
+# "libva-dev" = "" #-drm 64-bit development files not found, VA video acceleration won't be supported.
+# "libgphoto2-dev" = "" # 64-bit development files not found, digital cameras won't be supported.
+# "libpulse-dev" = "" # 64-bit development files not found or too old, Pulse won't be supported.
+# "libffmpeg-nvenc-dev" = ""
+# "libffmpeg-ocaml" = ""
+# "libffmpeg-ocaml-dev" = ""
+# "libffmpeg-ocaml-dev-vprs6" = ""
+# "libffmpeg-ocaml-vprs6" = ""                                                                       
+# "libffmpegthumbnailer-dev" = ""                               
+# "libffmpegthumbnailer4v5" = ""          
 # ##configure: gstreamer-1.0 base plugins 64-bit development files not found, GStreamer won't be supported.
 # ##configure: OSS sound system found but too old (OSSv4 needed), OSS won't be supported.
 # "libudev-dev" = "" # 64-bit development files not found, plug and play won't be supported.
-# "libSDL2-dev" = "" # 64-bit development files not found, SDL2 won't be supported.
+# "libsdl2-dev" = "" # 64-bit development files not found, SDL2 won't be supported.
 # "libcapi20-dev" = "" # 64-bit development files not found, ISDN won't be supported.
-# "libcups-dev" = "" # 64-bit development files not found, CUPS won't be supported.
+# "libcups2-dev" = "" # 64-bit development files not found, CUPS won't be supported.
 # "libkrb5-dev" = "" # 64-bit development files not found (or too old), Kerberos won't be supported.
-# "libgssapi-dev" = "" #_krb5 64-bit development files not found (or too old), Kerberos won't be supported.
-# "libnetapi-dev" = "" # not found, Samba NetAPI won't be supported.
-# "libvulkan-dev" = ""
-# "libMoltenVK-dev" = "" #  64-bit development files not found, Vulkan won't be supported.
-
-
-
-
-
+# "libgssapi-krb5-2" = ""      
+# "libgssapi-perl" = ""
+# "libgssapi3t64-heimdal" = ""                             
+# "libnet-dev" = ""
+# "libnet1" = ""
+"libvulkan-dev" = ""
+"libvkd3d-dev" = ""
+"libvkd3d-headers" = ""
+"libvkd3d-shader1" = ""
+"libvkd3d-utils1" = ""
+"libvkd3d1" = ""
+"libvkfft-dev" = ""
 
 [Python]
 # "bzip2" = ""
