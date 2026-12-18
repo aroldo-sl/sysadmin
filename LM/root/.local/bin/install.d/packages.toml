@@ -101,6 +101,8 @@
 # "mingw-w64" = ""
 # "oss4-dev" = ""
 # "opencl-dev" = "" # 64-bit development files not found, OpenCL won't be supported.
+"libgstreamer1.0-dev" = ""
+"libgstreamer-plugins-base1.0-dev" = ""
 
 [Python]
 # "bzip2" = ""
