@@ -53,11 +53,10 @@
 # "dupeguru" = ""
 
 [Wine]
-"bison" = ""
-"flex" = ""
-"libasound-dev"  = ""
-"mingw-w64" = ""
-## from ./config:
+# "bison" = ""
+# "flex" = ""
+# "libasound-dev"  = ""
+# "mingw-w64" = ""
 # "libxxf86vm-dev" = "" # 64-bit development files not found, XFree86 Vidmode won't be supported.
 # "libxkbregistry-dev" = "" # 64-bit development files not found, the Wayland driver won't be supported.
 # "opencl-dev" = "" # 64-bit development files not found, OpenCL won't be supported.
@@ -88,13 +87,13 @@
 # "libgssapi3t64-heimdal" = ""                             
 # "libnet-dev" = ""
 # "libnet1" = ""
-"libvulkan-dev" = ""
-"libvkd3d-dev" = ""
-"libvkd3d-headers" = ""
-"libvkd3d-shader1" = ""
-"libvkd3d-utils1" = ""
-"libvkd3d1" = ""
-"libvkfft-dev" = ""
+# "libvulkan-dev" = ""
+# "libvkd3d-dev" = ""
+# "libvkd3d-headers" = ""
+# "libvkd3d-shader1" = ""
+# "libvkd3d-utils1" = ""
+# "libvkd3d1" = ""
+# "libvkfft-dev" = ""
 
 [Python]
 # "bzip2" = ""
