@@ -57,6 +57,41 @@
 "flex" = ""
 "libasound-dev"  = ""
 "mingw-w64" = ""
+## from ./config:
+# "libxxf86vm-dev" = "" # 64-bit development files not found, XFree86 Vidmode won't be supported.
+# "libxkbregistry-dev" = "" # 64-bit development files not found, the Wayland driver won't be supported.
+# "opencl-dev" = "" # 64-bit development files not found, OpenCL won't be supported.
+# "libpcap-dev" = "" # 64-bit development files not found, wpcap won't be supported.
+# ##configure: libpcsclite not found, smart cards won't be supported.
+# "libsane-dev" = "" # 64-bit development files not found, scanners won't be supported.
+# "libusb-dev" = "" #-1.0 64-bit development files not found (or too old), USB devices won't be supported.
+"libv4l-dev" = "" # 64-bit development files not found.
+"libva-dev" = "" #-drm 64-bit development files not found, VA video acceleration won't be supported.
+"libgphoto2-dev" = "" # 64-bit development files not found, digital cameras won't be supported.
+"libpulse-dev" = "" # 64-bit development files not found or too old, Pulse won't be supported.
+"libffmpeg-nvenc-dev" = ""
+"libffmpeg-ocaml" = ""
+"libffmpeg-ocaml-dev" = ""
+"libffmpeg-ocaml-dev-vprs6" = ""
+"libffmpeg-ocaml-vprs6" = ""                                                                       
+"libffmpegthumbnailer-dev" = ""                               
+"libffmpegthumbnailer4v5" = ""          
+# ##configure: gstreamer-1.0 base plugins 64-bit development files not found, GStreamer won't be supported.
+# ##configure: OSS sound system found but too old (OSSv4 needed), OSS won't be supported.
+# "libudev-dev" = "" # 64-bit development files not found, plug and play won't be supported.
+# "libSDL2-dev" = "" # 64-bit development files not found, SDL2 won't be supported.
+# "libcapi20-dev" = "" # 64-bit development files not found, ISDN won't be supported.
+# "libcups-dev" = "" # 64-bit development files not found, CUPS won't be supported.
+# "libkrb5-dev" = "" # 64-bit development files not found (or too old), Kerberos won't be supported.
+# "libgssapi-dev" = "" #_krb5 64-bit development files not found (or too old), Kerberos won't be supported.
+# "libnetapi-dev" = "" # not found, Samba NetAPI won't be supported.
+# "libvulkan-dev" = ""
+# "libMoltenVK-dev" = "" #  64-bit development files not found, Vulkan won't be supported.
+
+
+
+
+
 
 [Python]
 # "bzip2" = ""
