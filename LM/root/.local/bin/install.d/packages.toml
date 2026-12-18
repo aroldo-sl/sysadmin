@@ -94,6 +94,18 @@
 # "libvkd3d-utils1" = ""
 # "libvkd3d1" = ""
 # "libvkfft-dev" = ""
+####
+# "libpcsclite-dev" = ""
+# "libpcsclite1" = ""
+# "libusb-1.0-0-dev" = ""
+# "librust-gstreamer-dev" = ""
+#"oos4-dev" = ""
+#libnet-dev" = ""
+#"libpcsclite-dev" = ""
+#"libusb3380-dev" = ""
+
+
+
 
 [Python]
 # "bzip2" = ""
@@ -139,6 +151,7 @@
 # "uuid-dev" = ""
 # "xz-utils" = ""
 # "zlib1g-dev" = ""
+
 
 [Emacs] # ## https://gist.github.com/zoliky/0445b20676bfa85450d7df006066ceb7
 # "autoconf" = ""
