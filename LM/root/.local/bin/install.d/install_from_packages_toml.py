@@ -124,7 +124,7 @@ def _script():
     section_headers = [
         "general",
         "Wine",
-        #"Emacs",
+        "Emacs",
         #"Python",
         #"desktop",
         ]
