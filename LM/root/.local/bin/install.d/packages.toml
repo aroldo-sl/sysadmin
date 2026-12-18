@@ -6,10 +6,9 @@
 # "arp-scan" = ""
 # "bluetooth" = ""
 # "build-essential" = ""
-"cmake" = ""
-"flex" = ""
+# "cmake" = ""
 # "default-jdk" = ""
-"dconf-editor" = ""
+# "dconf-editor" = ""
 # "fd-find" = ""  # command: fdfind 
 # "ffmpeg" = ""
 # "fsarchiver" = ""
@@ -27,7 +26,7 @@
 # "librsvg2-bin" = ""
 # "libsqlite3-dev" = ""
 # "members" = ""
-# # "mit-scheme" = "" #[use Guile instead] 
+# # "mit-scheme" = "" #[use Guile instead]
 # "most" = ""
 # "nmap" = ""
 # "openssh-client" = ""
@@ -52,6 +51,12 @@
 # "xclip" = ""
 # "xsel" = ""
 # "dupeguru" = ""
+
+[Wine]
+"bison" = ""
+"flex" = ""
+"libasound-dev"  = ""
+"mingw-w64" = ""
 
 [Python]
 # "bzip2" = ""

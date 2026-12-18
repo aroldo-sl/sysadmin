@@ -123,6 +123,7 @@ def _script():
     assert Path(toml_filename).resolve() in workdir_path.iterdir(), '"packages.toml" not found'
     section_headers = [
         "general",
+        "Wine",
         #"Emacs",
         #"Python",
         #"desktop",
