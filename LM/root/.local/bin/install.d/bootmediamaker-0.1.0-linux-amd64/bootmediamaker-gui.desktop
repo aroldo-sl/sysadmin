@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=BootMediaMaker
+GenericName=Bootable USB creator
+Comment=Create bootable USB media from ISO images
+Exec=bootmediamaker-gui
+Icon=bootmediamaker-gui
+Terminal=false
+Categories=System;Utility;
+Keywords=USB;ISO;boot;live;installer;

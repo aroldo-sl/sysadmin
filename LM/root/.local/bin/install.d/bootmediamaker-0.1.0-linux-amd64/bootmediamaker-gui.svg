@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: The bootmediamaker authors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- USB stick: connector at the top, body below, with a boot arrow -->
+  <rect x="44" y="8" width="40" height="30" rx="3" fill="#b0b8c4" stroke="#5a6472" stroke-width="3"/>
+  <rect x="54" y="16" width="7" height="7" fill="#5a6472"/>
+  <rect x="67" y="16" width="7" height="7" fill="#5a6472"/>
+  <rect x="32" y="36" width="64" height="84" rx="10" fill="#3f51b5" stroke="#283593" stroke-width="3"/>
+  <path d="M64 56 v34 m-15 -15 l15 15 l15 -15" fill="none" stroke="#ffffff" stroke-width="9"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="46" y="100" width="36" height="7" rx="3" fill="#ffffff"/>
+</svg>
