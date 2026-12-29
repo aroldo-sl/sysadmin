@@ -79,3 +79,6 @@ nnoremap + :winc +<CR>
 
 " Create new tab from current buffer
 nnoremap <space>p :tab split<CR>
+
+" Toggle line numbers
+nnoremap <F12> :set nu!<CR>
